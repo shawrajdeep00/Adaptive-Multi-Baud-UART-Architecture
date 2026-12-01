@@ -1,0 +1,20 @@
+# Vivado-generated data
+.Xil/
+*.jou
+*.log
+*.str
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+*.dcp
+*.wdb
+*.bit
+*.ltx
+build/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
