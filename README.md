@@ -6,6 +6,12 @@ This project implements a custom UART communication link on the Digilent Basys 3
 
 The final implementation supports six baud rates, automatic initial baud detection, odd-parity framing, CRC-protected packets, bidirectional stop-and-wait transactions, retransmission, duplicate suppression, a bounded producer FIFO, and coordinated changes of baud rate between packet batches without restarting the session.
 
+## Research paper
+
+[**Read the complete research paper (PDF, 28 pages)**](Adaptive_Multi_Baud_UART_Research_Report_Conclusion_References.pdf)
+
+The paper documents the UART architecture, design development, hardware verification, fault injection, timing analysis, randomized baud switching and final conclusions, with references.
+
 ## Key hardware results
 
 | Experiment | Blocks per direction | Baud transitions | Elapsed | Result |
